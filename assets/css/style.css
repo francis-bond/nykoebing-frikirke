@@ -769,6 +769,15 @@ blockquote.bible-verse {
   grid-row: span 2;
 }
 
+.gallery-grid--two {
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 340px;
+}
+
+.gallery-grid img.top {
+  object-position: center top;
+}
+
 /* ===== PROGRAM SECTION ===== */
 .program-grid {
   display: grid;
